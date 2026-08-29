@@ -1,0 +1,74 @@
+{
+  "events": [
+    {"id": 2, "name": "Gameweek 2", "is_current": false, "is_next": false, "finished": true},
+    {"id": 3, "name": "Gameweek 3", "is_current": true, "is_next": false, "finished": false},
+    {"id": 4, "name": "Gameweek 4", "is_current": false, "is_next": true, "finished": false}
+  ],
+  "teams": [
+    {
+      "id": 1, "name": "Arsenal", "short_name": "ARS", "strength": 4,
+      "strength_overall_home": 1250, "strength_overall_away": 1300,
+      "strength_attack_home": 1240, "strength_attack_away": 1290,
+      "strength_defence_home": 1260, "strength_defence_away": 1310
+    },
+    {
+      "id": 11, "name": "Man City", "short_name": "MCI", "strength": 5,
+      "strength_overall_home": 1350, "strength_overall_away": 1360,
+      "strength_attack_home": 1370, "strength_attack_away": 1380,
+      "strength_defence_home": 1330, "strength_defence_away": 1340
+    }
+  ],
+  "elements": [
+    {
+      "id": 351, "web_name": "Haaland", "first_name": "Erling", "second_name": "Haaland",
+      "team": 11, "element_type": 4, "now_cost": 150, "selected_by_percent": "72.3",
+      "status": "a", "chance_of_playing_next_round": null, "news": "",
+      "total_points": 42, "minutes": 270, "starts": 3,
+      "goals_scored": 5, "assists": 1, "clean_sheets": 0, "goals_conceded": 3,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 0,
+      "yellow_cards": 0, "red_cards": 0, "saves": 0, "bonus": 6, "bps": 120,
+      "influence": "200.0", "creativity": "50.0", "threat": "300.0", "ict_index": "55.0",
+      "expected_goals": "3.85", "expected_assists": "0.42",
+      "expected_goal_involvements": "4.27", "expected_goals_conceded": "2.90",
+      "expected_goals_per_90": "1.28", "expected_assists_per_90": "0.14",
+      "expected_goal_involvements_per_90": "1.42", "expected_goals_conceded_per_90": "0.97",
+      "defensive_contribution": 2, "defensive_contribution_per_90": "0.67",
+      "form": "14.0", "points_per_game": "14.0", "value_form": "0.9", "value_season": "2.8",
+      "transfers_in_event": 120000, "transfers_out_event": 30000
+    },
+    {
+      "id": 233, "web_name": "Bruno Fernandes", "first_name": "Bruno", "second_name": "Fernandes",
+      "team": 1, "element_type": 3, "now_cost": 85, "selected_by_percent": "31.1",
+      "status": "a", "chance_of_playing_next_round": null, "news": "",
+      "total_points": 28, "minutes": 270, "starts": 3,
+      "goals_scored": 2, "assists": 3, "clean_sheets": 1, "goals_conceded": 2,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 0,
+      "yellow_cards": 1, "red_cards": 0, "saves": 0, "bonus": 3, "bps": 95,
+      "influence": "150.0", "creativity": "180.0", "threat": "120.0", "ict_index": "45.0",
+      "expected_goals": "1.10", "expected_assists": "1.95",
+      "expected_goal_involvements": "3.05", "expected_goals_conceded": "2.10",
+      "expected_goals_per_90": "0.37", "expected_assists_per_90": "0.65",
+      "expected_goal_involvements_per_90": "1.02", "expected_goals_conceded_per_90": "0.70",
+      "defensive_contribution": 5, "defensive_contribution_per_90": "1.67",
+      "form": "9.3", "points_per_game": "9.3", "value_form": "1.1", "value_season": "3.3",
+      "transfers_in_event": 40000, "transfers_out_event": 15000
+    },
+    {
+      "id": 999, "web_name": "Benchwarmer", "first_name": "Bench", "second_name": "Warmer",
+      "team": 1, "element_type": 2, "now_cost": 40, "selected_by_percent": "0.1",
+      "status": "a", "chance_of_playing_next_round": null, "news": "",
+      "total_points": 0, "minutes": 0, "starts": 0,
+      "goals_scored": 0, "assists": 0, "clean_sheets": 0, "goals_conceded": 0,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 0,
+      "yellow_cards": 0, "red_cards": 0, "saves": 0, "bonus": 0, "bps": 0,
+      "influence": "0.0", "creativity": "0.0", "threat": "0.0", "ict_index": "0.0",
+      "expected_goals": "0.00", "expected_assists": "0.00",
+      "expected_goal_involvements": "0.00", "expected_goals_conceded": "0.00",
+      "expected_goals_per_90": "0.00", "expected_assists_per_90": "0.00",
+      "expected_goal_involvements_per_90": "0.00", "expected_goals_conceded_per_90": "0.00",
+      "defensive_contribution": 0, "defensive_contribution_per_90": "0.00",
+      "form": "0.0", "points_per_game": "0.0", "value_form": "0.0", "value_season": "0.0",
+      "transfers_in_event": 0, "transfers_out_event": 0
+    }
+  ]
+}

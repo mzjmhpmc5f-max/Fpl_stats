@@ -1,0 +1,19 @@
+{
+  "fixtures": [],
+  "history": [
+    {
+      "element": 233, "fixture": 11, "opponent_team": 11, "team_id": 1,
+      "total_points": 9, "was_home": false, "kickoff_time": "2026-08-16T14:00:00Z",
+      "round": 1, "minutes": 90, "starts": 1,
+      "goals_scored": 1, "assists": 0, "clean_sheets": 0, "goals_conceded": 2,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 0,
+      "yellow_cards": 0, "red_cards": 0, "saves": 0, "bonus": 1, "bps": 28,
+      "influence": "50.0", "creativity": "60.0", "threat": "40.0", "ict_index": "15.0",
+      "value": 84, "selected": 1200000, "transfers_in": 10000, "transfers_out": 5000,
+      "expected_goals": "0.30", "expected_assists": "0.60",
+      "expected_goal_involvements": "0.90", "expected_goals_conceded": "0.70",
+      "defensive_contribution": 2
+    }
+  ],
+  "history_past": []
+}

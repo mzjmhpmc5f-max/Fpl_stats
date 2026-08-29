@@ -1,0 +1,43 @@
+{
+  "fixtures": [],
+  "history": [
+    {
+      "element": 351, "fixture": 10, "opponent_team": 1, "team_id": 11,
+      "total_points": 15, "was_home": true, "kickoff_time": "2026-08-16T14:00:00Z",
+      "round": 1, "minutes": 90, "starts": 1,
+      "goals_scored": 2, "assists": 0, "clean_sheets": 1, "goals_conceded": 0,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 0,
+      "yellow_cards": 0, "red_cards": 0, "saves": 0, "bonus": 3, "bps": 45,
+      "influence": "80.0", "creativity": "10.0", "threat": "120.0", "ict_index": "21.0",
+      "value": 148, "selected": 4200000, "transfers_in": 50000, "transfers_out": 10000,
+      "expected_goals": "1.50", "expected_assists": "0.10",
+      "expected_goal_involvements": "1.60", "expected_goals_conceded": "0.80",
+      "defensive_contribution": 1
+    },
+    {
+      "element": 351, "fixture": 20, "opponent_team": 4, "team_id": 11,
+      "total_points": 12, "was_home": false, "kickoff_time": "2026-08-23T14:00:00Z",
+      "round": 2, "minutes": 90, "starts": 1,
+      "goals_scored": 2, "assists": 0, "clean_sheets": 0, "goals_conceded": 1,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 0,
+      "yellow_cards": 0, "red_cards": 0, "saves": 0, "bonus": 2, "bps": 38,
+      "influence": "70.0", "creativity": "8.0", "threat": "110.0", "ict_index": "18.8",
+      "value": 149, "selected": 4300000, "transfers_in": 40000, "transfers_out": 20000,
+      "expected_goals": "1.60", "expected_assists": "0.05",
+      "expected_goal_involvements": "1.65", "expected_goals_conceded": "1.10",
+      "defensive_contribution": 1
+    }
+  ],
+  "history_past": [
+    {
+      "season_name": "2024/25", "start_cost": 140, "end_cost": 149,
+      "total_points": 224, "minutes": 2500, "starts": 28,
+      "goals_scored": 27, "assists": 5, "clean_sheets": 12, "goals_conceded": 25,
+      "own_goals": 0, "penalties_saved": 0, "penalties_missed": 1,
+      "yellow_cards": 2, "red_cards": 0, "saves": 0, "bonus": 28, "bps": 780,
+      "influence": "1200.0", "creativity": "300.0", "threat": "2100.0", "ict_index": "360.0",
+      "expected_goals": "22.10", "expected_assists": "3.40",
+      "expected_goal_involvements": "25.50", "expected_goals_conceded": "24.00"
+    }
+  ]
+}
